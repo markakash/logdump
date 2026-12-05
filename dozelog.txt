@@ -1,0 +1,159 @@
+SERVICE com.android.systemui/.SystemUIService 7b81870 pid=3230 user=0
+  Client:
+    Dump starting: 12-05 21:11:18.198
+
+
+    BUFFER DozeLog:
+    ----------------------------------------------------------------------------
+    12-05 20:57:49.676 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 20:57:49.676 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 20:57:49.676 I DozeLog: Display state requested to OFF
+    12-05 20:57:49.677 I DozeLog: Display state changed to OFF
+    12-05 20:57:49.677 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE
+    12-05 20:57:49.679 I DozeLog: Pending unschedule time tick, isPending=false, isTimeTickScheduled:false
+    12-05 20:57:49.681 I DozeLog: Doze screen brightness requested, brightness=0.06669999659061432
+    12-05 20:57:49.681 I DozeLog: Doze screen brightness set, brightness=0.06669999659061432
+    12-05 20:57:49.700 I DozeLog: Screen on, pulsing=false
+    12-05 20:57:49.700 I DozeLog: Dozing=false
+    12-05 20:57:49.728 I DozeLog: Doze state changed to FINISH
+    12-05 20:57:49.728 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 20:57:49.728 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 20:57:49.728 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 20:57:49.728 I DozeLog: Doze state sent to all DozeMachineParts stateSent=FINISH
+    12-05 20:57:49.753 I DozeLog: Keyguard visibility change, isVisible=false
+    12-05 20:59:50.427 I DozeLog: Doze state changed to INITIALIZED
+    12-05 20:59:50.427 I DozeLog: Dozing=false
+    12-05 20:59:50.430 I DozeLog: Dozing changed dozing=true
+    12-05 20:59:50.435 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 20:59:50.435 I DozeLog: Display state requested to OFF
+    12-05 20:59:50.435 I DozeLog: Display state changed to OFF
+    12-05 20:59:50.435 I DozeLog: Doze state sent to all DozeMachineParts stateSent=INITIALIZED
+    12-05 20:59:50.435 I DozeLog: Doze screen brightness requested, brightness=0.02669999748468399
+    12-05 20:59:50.435 I DozeLog: Doze screen brightness set, brightness=0.02669999748468399
+    12-05 20:59:50.435 I DozeLog: Doze state changed to DOZE
+    12-05 20:59:50.435 I DozeLog: Register sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 20:59:50.435 I DozeLog: Register sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 20:59:50.435 I DozeLog: Register sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 20:59:50.436 I DozeLog: Doze screen brightness requested, brightness=0.06669999659061432
+    12-05 20:59:50.436 I DozeLog: Doze screen brightness set, brightness=0.06669999659061432
+    12-05 20:59:50.436 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 20:59:50.436 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 20:59:50.436 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE
+    12-05 20:59:50.449 I DozeLog: Display state requested to OFF
+    12-05 20:59:50.449 I DozeLog: Display state changed to OFF
+    12-05 20:59:50.454 I DozeLog: Screen off, why=3
+    12-05 20:59:54.745 I DozeLog: Keyguard visibility change, isVisible=true
+    12-05 21:11:11.905 D DozeLog: Sensor triggered, type=pickup
+    12-05 21:11:11.914 I DozeLog: Doze state changed to DOZE_REQUEST_PULSE
+    12-05 21:11:11.916 D DozeLog: Time tick scheduledAt=12-05 21:11:11.9 triggerAt=12-05 21:12:00.0
+    12-05 21:11:11.918 I DozeLog: Pulse start, reason=pickup
+    12-05 21:11:11.921 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:11.922 I DozeLog: Display state requested to ON
+    12-05 21:11:11.922 I DozeLog: Display state changed to ON
+    12-05 21:11:11.922 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE_REQUEST_PULSE
+    12-05 21:11:11.922 I DozeLog: Doze state changed to DOZE_PULSING
+    12-05 21:11:11.922 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:11.922 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:11.923 I DozeLog: Display state requested to ON
+    12-05 21:11:11.923 I DozeLog: Display state changed to ON
+    12-05 21:11:11.923 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE_PULSING
+    12-05 21:11:11.923 D DozeLog: PickupWakeup withinVibrationThreshold=false
+    12-05 21:11:11.923 I DozeLog: Register sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 21:11:12.212 D DozeLog: Pulse-scrimCallback-onFinished dozing=true pulseReason=pickup
+    12-05 21:11:13.274 D DozeLog: Sensor triggered, type=pickup
+    12-05 21:11:13.278 I DozeLog: Pulse dropped, cannot pulse from=requestPulse - dozeState cannot pulse state=DOZE_PULSING
+    12-05 21:11:13.278 D DozeLog: PickupWakeup withinVibrationThreshold=false
+    12-05 21:11:13.278 I DozeLog: Register sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 21:11:13.516 D DozeLog: Pulse-scrimCallback-onFinished dozing=true pulseReason=pickup
+    12-05 21:11:13.516 I DozeLog: Dozing changed dozing=false
+    12-05 21:11:13.516 D DozeLog: Pulse-cancel dozing=false pulseReason=pickup
+    12-05 21:11:13.516 I DozeLog: Pulse finish
+    12-05 21:11:13.517 I DozeLog: Doze state changed to DOZE_PULSE_DONE
+    12-05 21:11:13.517 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE_PULSE_DONE
+    12-05 21:11:13.517 I DozeLog: Doze state changed to DOZE
+    12-05 21:11:13.517 I DozeLog: Register sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:13.517 I DozeLog: Register sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:13.517 I DozeLog: Pending unschedule time tick, isPending=true, isTimeTickScheduled:false
+    12-05 21:11:13.517 I DozeLog: Pending unschedule time tick, isPending=false, isTimeTickScheduled:false
+    12-05 21:11:13.517 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:13.517 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:13.517 I DozeLog: Display state requested to OFF
+    12-05 21:11:13.517 I DozeLog: Display state changed to OFF
+    12-05 21:11:13.518 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE
+    12-05 21:11:13.518 I DozeLog: Doze screen brightness requested, brightness=0.06669999659061432
+    12-05 21:11:13.518 I DozeLog: Doze screen brightness set, brightness=0.06669999659061432
+    12-05 21:11:13.548 I DozeLog: Screen on, pulsing=false
+    12-05 21:11:13.551 I DozeLog: Dozing=false
+    12-05 21:11:13.588 I DozeLog: Doze state changed to FINISH
+    12-05 21:11:13.589 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 21:11:13.589 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:13.589 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:13.589 I DozeLog: Doze state sent to all DozeMachineParts stateSent=FINISH
+    12-05 21:11:13.604 I DozeLog: Keyguard visibility change, isVisible=false
+    12-05 21:11:14.886 I DozeLog: Doze state changed to INITIALIZED
+    12-05 21:11:14.886 I DozeLog: Dozing=false
+    12-05 21:11:14.887 I DozeLog: Dozing changed dozing=true
+    12-05 21:11:14.888 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:14.888 I DozeLog: Display state requested to OFF
+    12-05 21:11:14.888 I DozeLog: Display state changed to OFF
+    12-05 21:11:14.888 I DozeLog: Doze state sent to all DozeMachineParts stateSent=INITIALIZED
+    12-05 21:11:14.889 I DozeLog: Doze state changed to DOZE
+    12-05 21:11:14.889 I DozeLog: Register sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 21:11:14.889 I DozeLog: Register sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:14.889 I DozeLog: Register sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:14.889 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:14.889 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:14.889 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE
+    12-05 21:11:14.890 I DozeLog: Doze screen brightness requested, brightness=0.06669999659061432
+    12-05 21:11:14.890 I DozeLog: Doze screen brightness set, brightness=0.06669999659061432
+    12-05 21:11:14.890 I DozeLog: Doze screen brightness requested, brightness=0.06669999659061432
+    12-05 21:11:14.890 I DozeLog: Doze screen brightness set, brightness=0.06669999659061432
+    12-05 21:11:14.904 I DozeLog: Display state requested to OFF
+    12-05 21:11:14.904 I DozeLog: Display state changed to OFF
+    12-05 21:11:15.097 I DozeLog: Keyguard visibility change, isVisible=true
+    12-05 21:11:15.103 I DozeLog: Screen off, why=2
+    12-05 21:11:15.515 D DozeLog: Sensor triggered, type=pickup
+    12-05 21:11:15.519 I DozeLog: Doze state changed to DOZE_REQUEST_PULSE
+    12-05 21:11:15.520 D DozeLog: Time tick scheduledAt=12-05 21:11:15.5 triggerAt=12-05 21:12:00.0
+    12-05 21:11:15.520 I DozeLog: Pulse start, reason=pickup
+    12-05 21:11:15.521 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:15.521 I DozeLog: Display state requested to ON
+    12-05 21:11:15.521 I DozeLog: Display state changed to ON
+    12-05 21:11:15.521 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE_REQUEST_PULSE
+    12-05 21:11:15.521 I DozeLog: Doze state changed to DOZE_PULSING
+    12-05 21:11:15.521 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:15.521 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:15.521 I DozeLog: Display state requested to ON
+    12-05 21:11:15.521 I DozeLog: Display state changed to ON
+    12-05 21:11:15.521 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE_PULSING
+    12-05 21:11:15.522 D DozeLog: PickupWakeup withinVibrationThreshold=false
+    12-05 21:11:15.522 I DozeLog: Register sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 21:11:15.799 D DozeLog: Pulse-scrimCallback-onFinished dozing=true pulseReason=pickup
+    12-05 21:11:16.379 D DozeLog: Pulse-scrimCallback-onFinished dozing=true pulseReason=pickup
+    12-05 21:11:16.379 I DozeLog: Dozing changed dozing=false
+    12-05 21:11:16.379 D DozeLog: Pulse-cancel dozing=false pulseReason=pickup
+    12-05 21:11:16.379 I DozeLog: Pulse finish
+    12-05 21:11:16.379 I DozeLog: Doze state changed to DOZE_PULSE_DONE
+    12-05 21:11:16.380 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE_PULSE_DONE
+    12-05 21:11:16.380 I DozeLog: Doze state changed to DOZE
+    12-05 21:11:16.380 I DozeLog: Register sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:16.380 I DozeLog: Register sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:16.380 I DozeLog: Pending unschedule time tick, isPending=true, isTimeTickScheduled:false
+    12-05 21:11:16.380 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:16.380 I DozeLog: Doze aod dimming scrim opacity set, opacity=0.0
+    12-05 21:11:16.380 I DozeLog: Display state requested to OFF
+    12-05 21:11:16.380 I DozeLog: Pending unschedule time tick, isPending=false, isTimeTickScheduled:false
+    12-05 21:11:16.381 I DozeLog: Display state changed to OFF
+    12-05 21:11:16.381 I DozeLog: Doze state sent to all DozeMachineParts stateSent=DOZE
+    12-05 21:11:16.383 I DozeLog: Doze screen brightness requested, brightness=0.06669999659061432
+    12-05 21:11:16.383 I DozeLog: Doze screen brightness set, brightness=0.06669999659061432
+    12-05 21:11:16.411 I DozeLog: Screen on, pulsing=false
+    12-05 21:11:16.412 I DozeLog: Dozing=false
+    12-05 21:11:16.412 I DozeLog: Doze state changed to FINISH
+    12-05 21:11:16.412 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Zte Pickup  Wakeup", vendor="zte", version=1, type=25, maxRange=1.0, resolution=1.0, power=0.001, minDelay=0}
+    12-05 21:11:16.412 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Double Tap Sensor", vendor="The LineageOS Project", version=1, type=65638, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:16.412 I DozeLog: Unregister sensor. Success=true sensor={Sensor name="Single Tap Sensor", vendor="The LineageOS Project", version=1, type=65637, maxRange=2048.0, resolution=1.0, power=0.001, minDelay=-1}
+    12-05 21:11:16.412 I DozeLog: Doze state sent to all DozeMachineParts stateSent=FINISH
+    12-05 21:11:16.974 I DozeLog: Keyguard visibility change, isVisible=false
+
+    Dump took 1ms
